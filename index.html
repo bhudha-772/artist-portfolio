@@ -3,437 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amara Vale portfolio</title>
-<meta name="description" content="Amara Vale: dancer, singer-songwriter and lead of Pulse Collective. Portfolio, videos, music, tour history and bookings.">
+<title>Amara Vale | Dancer & Singer</title>
+<meta name="description" content="Amara Vale: dancer, singer-songwriter and lead of Pulse Collective. Showreel, music, world tour history and bookings.">
+<meta property="og:title" content="Amara Vale | Dancer & Singer">
+<meta property="og:description" content="Movement you can hear. Showreel, music, tours and bookings.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541904845547-0eaf866de232?w=1200&h=630&fit=crop&q=80">
+<meta name="theme-color" content="#09090b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#130a0d);--ink:light-dark(#170c10,#fbeee8);--mute:light-dark(#5d4a50,#c9b3ab);
---coral:#ff4d3d;--deep:light-dark(#170c10,#0b0507);--sun:#ffd23f;--card:light-dark(#fff1ec,#21131a);--line:light-dark(#f1d9d1,#3a2129)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
-img,svg{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:Syne,"DM Sans",sans-serif;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,5vw,52px);font-weight:800;margin-bottom:12px}
-h3{font-size:20px;font-weight:600}
-p{margin:0 0 12px;max-width:68ch}
-.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lede{color:var(--mute);font-size:17px;margin-bottom:32px}
-.scroll{overflow-x:auto}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:var(--deep);color:#fbeee8;padding:0 max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
-.logo{font:800 22px Syne,sans-serif;text-decoration:none;flex:none}
-.logo span{color:var(--coral)}
-nav .scroll{display:flex;gap:4px;margin-left:auto;scrollbar-width:none}
-nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;min-height:44px;display:flex;align-items:center}
-nav .scroll a:hover{background:#ffffff1a}
-nav .cta{background:var(--coral);color:#170c10;font-weight:700}
-
-/* hero */
-.hero{background:var(--coral);color:#170c10;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;min-height:min(86vh,760px)}
-.hero h1{font-size:clamp(52px,9vw,112px);font-weight:800;letter-spacing:-.02em}
-.roles{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
-.roles span{background:#170c10;color:#fbeee8;padding:6px 14px;border-radius:999px;font-weight:500}
-.hero p{font-size:18px;max-width:46ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #170c10;cursor:pointer;font-size:16px;font-family:inherit}
-.btn.dark{background:#170c10;color:#fbeee8}
-.btn.ghost{background:transparent;color:#170c10}
-.stage{width:100%;height:auto;align-self:end}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:16px}.stage{max-height:420px;margin:0 auto}}
-
-/* stats */
-.stats{background:var(--deep);color:#fbeee8;padding-block:28px}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.stats b{display:block;font:800 clamp(32px,4.5vw,48px) Syne,sans-serif;color:var(--sun);line-height:1}
-.stats span{color:#c9b3ab;font-size:15px}
-@media(max-width:600px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-/* about */
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}
-.skills{display:grid;gap:14px}
-.skill div{display:flex;justify-content:space-between;font-weight:500;margin-bottom:6px}
-.skill i{display:block;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
-.skill i::after{content:"";display:block;height:100%;width:var(--w);background:var(--coral);border-radius:99px}
-@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
-
-/* timeline */
-.tl{background:var(--card)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:500 15px "DM Sans",sans-serif;cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.events{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.events li{display:grid;grid-template-columns:110px 18px minmax(0,1fr);gap:16px;padding-bottom:28px}
-.events time{font:800 22px Syne,sans-serif;color:var(--coral);text-align:right}
-.events .dot{position:relative}
-.events .dot::before{content:"";position:absolute;left:3px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--coral)}
-.events .dot::after{content:"";position:absolute;left:8px;top:24px;bottom:-28px;width:2px;background:var(--line)}
-.events li:last-child .dot::after{display:none}
-.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;margin-bottom:6px}
-.tag.dance{background:var(--coral);color:#170c10}.tag.music{background:var(--sun);color:#170c10}.tag.crew{background:var(--ink);color:var(--bg)}
-.events p{color:var(--mute);margin:4px 0 0}
-@media(max-width:600px){.events li{grid-template-columns:18px minmax(0,1fr)}.events time{grid-column:2;text-align:left;font-size:18px}.events .dot{grid-row:1/span 2}}
-
-/* videos */
-.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.vid{text-decoration:none;display:block;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
-.vid .th{position:relative;aspect-ratio:16/9}
-.vid .th svg{width:100%;height:100%}
-.vid .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 6px 20px #0005;transition:transform .2s}
-.vid:hover .play{transform:scale(1.1)}
-.vid .len{position:absolute;right:10px;bottom:10px;background:#000c;color:#fff;font-size:13px;padding:2px 8px;border-radius:6px}
-.vid .meta{padding:14px 16px 18px}
-.vid .meta span{color:var(--mute);font-size:14px}
-
-/* music */
-.music{background:var(--deep);color:#fbeee8}
-.music .lede{color:#c9b3ab}
-.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.rel{background:#ffffff0d;border-radius:18px;padding:14px}
-.rel svg{border-radius:12px;width:100%;aspect-ratio:1}
-.rel h3{margin-top:14px}
-.rel span{color:#c9b3ab;font-size:14px}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.links a{font-size:14px;padding:6px 12px;border:1px solid #ffffff40;border-radius:99px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
-.links a:hover{background:var(--sun);color:#170c10;border-color:var(--sun)}
-
-/* places */
-.places .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px}
-.region{margin-bottom:18px}
-.region div{display:flex;justify-content:space-between;font-weight:500;margin-bottom:6px}
-.region i{display:block;height:28px;border-radius:8px;background:var(--coral);width:var(--w)}
-.stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
-.stamp{border:2px dashed var(--coral);border-radius:16px;padding:14px 16px;background:var(--card);position:relative}
-.stamp b{font:800 20px Syne,sans-serif;display:block}
-.stamp small{color:var(--mute);font-size:14px;display:block}
-.stamp em{position:absolute;top:12px;right:12px;font-style:normal;font-weight:700;font-size:13px;color:var(--coral)}
-@media(max-width:820px){.places .wrap{grid-template-columns:1fr}}
-
-/* crew */
-.crew{background:var(--sun);color:#170c10}
-.crew .lede{color:#4a3a1a}
-.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
-.mem{background:#fff;border-radius:18px;padding:18px;text-align:center;color:#170c10}
-.mem svg{width:110px;height:110px;margin:0 auto 12px;border-radius:50%}
-.mem span{color:#5d4a50;font-size:14px}
-
-/* gallery */
-.gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
-.arrows{display:flex;gap:8px}
-.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
-.arrows button:hover{background:var(--coral);border-color:var(--coral);color:#170c10}
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.gal figure{flex:0 0 min(78vw,380px);margin:0;scroll-snap-align:start}
-.gal svg{width:100%;aspect-ratio:4/5;border-radius:18px}
-.gal figcaption{font-size:14px;color:var(--mute);margin-top:8px}
-
-/* booking */
-.book{background:var(--coral);color:#170c10}
-.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px}
-.book .lede{color:#3d1712}
-.contact div{margin-bottom:14px}
-.contact b{display:block;font-size:14px;font-weight:700}
-form{background:#fff;color:#170c10;border-radius:22px;padding:clamp(18px,3vw,32px);display:grid;gap:14px}
-label{font-weight:500;font-size:15px;display:grid;gap:6px}
-input,select,textarea{font:16px "DM Sans",sans-serif;padding:12px 14px;border:2px solid #e8d2ca;border-radius:12px;background:#fff;color:#170c10;min-height:48px;width:100%}
-input:focus,select:focus,textarea:focus{border-color:#170c10;outline:none}
-.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.ok{background:#170c10;color:#fbeee8;border-radius:12px;padding:14px;display:none}
-.ok.show{display:block}
-@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
-@media(max-width:480px){.row2{grid-template-columns:1fr}}
-
-footer{background:var(--deep);color:#c9b3ab;padding:28px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.note{font-size:13px;color:var(--mute);margin-top:16px}
-
-@media(prefers-reduced-motion:no-preference){
- .beam{animation:sway 6s ease-in-out infinite alternate;transform-origin:50% 0}
- .beam.b2{animation-delay:-3s}
-}
-@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
- <div class="wrap">
-  <a class="logo" href="#top">Amara<span>.</span></a>
-  <div class="scroll">
-   <a href="#about">About</a><a href="#experience">Experience</a><a href="#videos">Videos</a><a href="#music">Music</a><a href="#places">Places</a><a href="#crew">Crew</a><a href="#gallery">Gallery</a><a class="cta" href="#booking">Book</a>
-  </div>
- </div>
-</nav>
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-name"><span>Amara</span><span>Vale</span></div>
+  <div class="loader-count"><b id="count">0</b>%</div>
+  <div class="loader-bar"><i id="bar"></i></div>
+</div>
 
-<header class="hero band" id="top">
- <div class="wrap">
-  <div>
-   <h1>Amara Vale</h1>
-   <div class="roles"><span>Dancer</span><span>Singer–songwriter</span><span>Lead, Pulse Collective</span></div>
-   <p>Afro-contemporary movement and soulful vocals, on stage, on screen and with the crew. Ten years of shows, two EPs and a passport full of stamps.</p>
-   <div class="btns">
-    <a class="btn dark" href="#videos">▶ Watch the reel</a>
-    <a class="btn ghost" href="#booking">Book Amara</a>
-   </div>
-  </div>
+<!-- Cursor -->
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
 
-  <svg class="stage" viewBox="0 0 600 560" role="img" aria-label="Illustration of a dancer mid-leap holding a microphone under two spotlights, crowd in the foreground">
-   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f17"/><stop offset="1" stop-color="#5a1420"/></linearGradient>
-    <linearGradient id="lt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f" stop-opacity=".85"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></linearGradient>
-    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1119"/><stop offset="1" stop-color="#170c10"/></linearGradient>
-    <clipPath id="frame"><rect width="600" height="560" rx="28"/></clipPath>
-   </defs>
-   <g clip-path="url(#frame)">
-    <rect width="600" height="560" fill="url(#sky)"/>
-    <!-- truss -->
-    <rect x="0" y="22" width="600" height="14" fill="#170c10"/>
-    <g fill="#170c10"><rect x="120" y="36" width="34" height="26" rx="6"/><rect x="446" y="36" width="34" height="26" rx="6"/></g>
-    <!-- beams -->
-    <path class="beam" d="M137 60 L30 470 L300 470 Z" fill="url(#lt)" opacity=".7"/>
-    <path class="beam b2" d="M463 60 L300 470 L580 470 Z" fill="url(#lt)" opacity=".7"/>
-    <!-- backdrop speakers -->
-    <g fill="#1d0a10"><rect x="18" y="250" width="70" height="170" rx="8"/><rect x="512" y="250" width="70" height="170" rx="8"/></g>
-    <g fill="#3a1520"><circle cx="53" cy="300" r="20"/><circle cx="53" cy="370" r="26"/><circle cx="547" cy="300" r="20"/><circle cx="547" cy="370" r="26"/></g>
-    <!-- stage floor -->
-    <path d="M0 430 Q300 410 600 430 L600 560 L0 560 Z" fill="url(#floor)"/>
-    <ellipse cx="300" cy="448" rx="190" ry="20" fill="#ffd23f" opacity=".22"/>
-    <ellipse cx="300" cy="448" rx="110" ry="10" fill="#0b0507" opacity=".7"/>
-    <!-- dancer: split leap -->
-    <g stroke="#0b0507" stroke-linecap="round" stroke-linejoin="round" fill="none">
-     <!-- back leg -->
-     <path d="M300 268 Q360 286 430 300 Q452 304 470 296" stroke-width="26"/>
-     <!-- front leg -->
-     <path d="M292 270 Q240 300 186 330 Q170 338 160 352" stroke-width="28"/>
-     <!-- torso -->
-     <path d="M300 268 Q306 222 316 180" stroke-width="44"/>
-     <!-- arm up with mic -->
-     <path d="M318 176 Q350 150 362 112" stroke-width="18"/>
-     <!-- arm back -->
-     <path d="M310 180 Q268 186 236 160 Q226 150 220 136" stroke-width="16"/>
-    </g>
-    <!-- skirt flow -->
-    <path d="M276 250 Q300 238 326 252 Q348 280 372 288 Q326 292 300 280 Q272 296 236 300 Q262 280 276 250Z" fill="#ff4d3d"/>
-    <path d="M300 280 Q326 292 372 288 Q340 300 312 296Z" fill="#c22b1f"/>
-    <!-- head + hair -->
-    <circle cx="322" cy="146" r="22" fill="#0b0507"/>
-    <path d="M330 128 Q372 118 392 142 Q376 136 362 142 Q382 152 384 172 Q366 152 340 150Z" fill="#0b0507"/>
-    <!-- mic -->
-    <rect x="356" y="86" width="12" height="30" rx="5" fill="#2a2a2a" transform="rotate(18 362 100)"/>
-    <circle cx="368" cy="84" r="10" fill="#cfcfcf"/>
-    <circle cx="365" cy="81" r="3.5" fill="#fff"/>
-    <!-- feet -->
-    <ellipse cx="474" cy="294" rx="12" ry="7" fill="#0b0507" transform="rotate(-20 474 294)"/>
-    <ellipse cx="156" cy="358" rx="12" ry="7" fill="#0b0507" transform="rotate(50 156 358)"/>
-    <!-- music notes -->
-    <g fill="#ffd23f"><path d="M420 120 v40 a10 8 0 1 1 -6 -7 v-28 l24 -6 v34 a10 8 0 1 1 -6 -7 v-30 z"/><path d="M190 90 v32 a9 7 0 1 1 -6 -6 v-26 z"/></g>
-    <!-- confetti -->
-    <g fill="#ffd23f"><rect x="240" y="70" width="8" height="14" rx="2" transform="rotate(30 244 77)"/><rect x="470" y="200" width="8" height="14" rx="2" transform="rotate(-25 474 207)"/><circle cx="110" cy="200" r="5"/><circle cx="520" cy="130" r="4"/></g>
-    <g fill="#ff4d3d"><rect x="160" y="180" width="8" height="14" rx="2" transform="rotate(-40 164 187)"/><rect x="430" y="380" width="8" height="14" rx="2" transform="rotate(20 434 387)"/><circle cx="270" cy="110" r="4"/></g>
-    <!-- crowd -->
-    <g fill="#0b0507">
-     <circle cx="30" cy="520" r="34"/><circle cx="100" cy="530" r="30"/><circle cx="170" cy="512" r="32"/><circle cx="240" cy="528" r="30"/><circle cx="310" cy="516" r="33"/><circle cx="380" cy="530" r="30"/><circle cx="450" cy="514" r="32"/><circle cx="520" cy="526" r="30"/><circle cx="586" cy="514" r="32"/>
-     <path d="M150 500 l-10 -60 l16 0 z"/><path d="M432 498 l6 -64 l14 4 z"/>
-     <circle cx="148" cy="436" r="10"/><circle cx="446" cy="432" r="10"/>
-    </g>
-    <rect x="436" y="420" width="16" height="12" rx="3" fill="#fff" opacity=".8"/>
-   </g>
-  </svg>
- </div>
+<!-- Nav -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" data-hover>AV<sup>©</sup></a>
+  <nav class="links" aria-label="Main">
+    <a href="#about" data-hover>About</a>
+    <a href="#work" data-hover>Experience</a>
+    <a href="#reel" data-hover>Reel</a>
+    <a href="#music" data-hover>Music</a>
+    <a href="#world" data-hover>World</a>
+    <a href="#crew" data-hover>Crew</a>
+  </nav>
+  <a href="#book" class="pill magnetic" data-hover><span>Book Amara</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
 </header>
 
-<section class="stats" aria-label="Career highlights">
- <div class="wrap" id="stats"></div>
-</section>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#about">About</a><a href="#work">Experience</a><a href="#reel">Reel</a><a href="#music">Music</a><a href="#world">World</a><a href="#crew">Crew</a><a href="#book">Book</a>
+</div>
 
-<section class="band about" id="about">
- <div class="wrap">
-  <div>
-   <h2>Moves you can hear</h2>
-   <p class="lede">Dancer, vocalist and co-founder of Pulse Collective.</p>
-   <p>Amara blends Afro-contemporary, hip-hop and street jazz with live vocals, so the choreography and the song are built together. She trained in contemporary dance and classical voice, then spent five years touring with dance companies before releasing her own music.</p>
-   <p>Today she splits her time between solo shows, choreography for music videos, and leading Pulse Collective, a six-person crew that performs at festivals, brand launches and competitions.</p>
-   <div class="btns"><a class="btn dark" href="#booking" style="border-color:var(--ink);background:var(--ink);color:var(--bg)">Download the press kit on request</a></div>
+<main>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <canvas id="blob" aria-hidden="true"></canvas>
+  <div class="hero-grain" aria-hidden="true"></div>
+
+  <figure class="float f1" data-depth="30"><img src="https://images.unsplash.com/photo-1541904845547-0eaf866de232?w=600&q=80&auto=format&fit=crop" alt="Dancer in red light mid-movement"></figure>
+  <figure class="float f2" data-depth="-24"><img src="https://images.unsplash.com/photo-1608319917470-9d9179430f8d?w=600&q=80&auto=format&fit=crop" alt="Singer with microphone under purple stage lights"></figure>
+
+  <div class="hero-top">
+    <p class="kicker">Dancer <em>&amp;</em> singer–songwriter</p>
+    <p class="kicker right">Based in Lagos<br>Performing worldwide</p>
   </div>
-  <div>
-   <h3 style="margin-bottom:18px">Disciplines</h3>
-   <div class="skills" id="skills"></div>
+
+  <h1 class="hero-title" aria-label="Amara Vale">
+    <span class="line"><span class="word">Amara</span></span>
+    <span class="line l2"><em class="serif">the</em><span class="word">Vale</span></span>
+  </h1>
+
+  <div class="hero-bottom">
+    <p class="hero-lede">Movement you can hear. Afro‑contemporary choreography, live vocals, and the energy of <b>Pulse Collective</b>.</p>
+    <a href="#reel" class="round magnetic" data-hover data-label="Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <span>Watch reel</span>
+    </a>
+    <div class="scroll-cue"><span>Scroll</span><i></i></div>
   </div>
- </div>
 </section>
 
-<section class="band tl" id="experience">
- <div class="wrap">
-  <h2>Experience</h2>
-  <p class="lede">Shows, tours, releases and crew milestones. Filter by what you need.</p>
-  <div class="filters" role="group" aria-label="Filter experience">
-   <button id="f-all" data-f="all" aria-pressed="true">Everything</button>
-   <button id="f-dance" data-f="dance" aria-pressed="false">Dance</button>
-   <button id="f-music" data-f="music" aria-pressed="false">Music</button>
-   <button id="f-crew" data-f="crew" aria-pressed="false">Crew</button>
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track" id="mq">
+    <span>Dancer</span><b>✦</b><span class="o">Singer</span><b>✦</b><span>Choreographer</span><b>✦</b><span class="o">Crew lead</span><b>✦</b>
+    <span>Dancer</span><b>✦</b><span class="o">Singer</span><b>✦</b><span>Choreographer</span><b>✦</b><span class="o">Crew lead</span><b>✦</b>
   </div>
-  <ol class="events" id="events"></ol>
- </div>
-</section>
+</div>
 
-<section class="band" id="videos">
- <div class="wrap">
-  <h2>Videos</h2>
-  <p class="lede">Performance reels, music videos and crew battles.</p>
-  <div class="vids" id="vids"></div>
- </div>
-</section>
-
-<section class="band music" id="music">
- <div class="wrap">
-  <h2>Music</h2>
-  <p class="lede">Releases written, sung and choreographed by Amara.</p>
-  <div class="tracks" id="tracks"></div>
- </div>
-</section>
-
-<section class="band places" id="places">
- <div class="wrap">
-  <div>
-   <h2>Places performed</h2>
-   <p class="lede">18 cities across 4 continents.</p>
-   <div id="regions"></div>
+<!-- About -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-img reveal-img">
+      <img src="https://images.unsplash.com/photo-1529229504105-4ea795dcbf59?w=1100&q=80&auto=format&fit=crop" alt="Dancer in motion blur on stage" data-parallax>
+      <span class="img-tag">On stage, 2025</span>
+    </div>
+    <div class="about-copy">
+      <p class="label">( About )</p>
+      <p class="statement split">I don’t separate the dance from the song. Every routine starts as a rhythm in my head and every track is written to be moved to. Ten years, three continents, one crew, and the stage still feels like home.</p>
+      <div class="stats">
+        <div><b data-count="10">0</b><span>Years on stage</span></div>
+        <div><b data-count="120" data-plus>0</b><span>Live shows</span></div>
+        <div><b data-count="18">0</b><span>Cities</span></div>
+        <div><b data-count="2">0</b><span>EPs released</span></div>
+      </div>
+    </div>
   </div>
-  <div class="stamps" id="stamps"></div>
- </div>
 </section>
 
-<section class="band crew" id="crew">
- <div class="wrap">
-  <h2>Pulse Collective</h2>
-  <p class="lede">The crew Amara co-founded in 2019. Six dancers, one sound.</p>
-  <div class="team" id="team"></div>
- </div>
-</section>
-
-<section class="band" id="gallery">
- <div class="wrap">
-  <div class="gal-head">
-   <div><h2>Gallery</h2><p class="lede" style="margin:0">Moments from stage, studio and set.</p></div>
-   <div class="arrows"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div>
+<!-- Experience -->
+<section class="work" id="work">
+  <div class="sec-head">
+    <h2 class="big">Experience</h2>
+    <p class="label">( 2016 — now )</p>
   </div>
-  <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery"></div>
- </div>
+  <ul class="rows" id="rows"></ul>
+  <div class="hover-img" id="hoverImg" aria-hidden="true"><img alt=""></div>
 </section>
 
-<section class="band book" id="booking">
- <div class="wrap">
-  <div>
-   <h2>Book Amara</h2>
-   <p class="lede">Solo performances, crew shows, choreography, workshops and features.</p>
-   <div class="contact">
-    <div><b>Management</b>bookings@amaravale.example</div>
-    <div><b>Phone</b>+1 555 0142</div>
-    <div><b>Based in</b>Available worldwide</div>
-    <div><b>Social</b>@amaravale on Instagram, TikTok and YouTube</div>
-   </div>
+<!-- Reel (horizontal) -->
+<section class="reel" id="reel">
+  <div class="reel-pin">
+    <div class="reel-head">
+      <h2 class="big">The <em class="serif">reel</em></h2>
+      <p class="label">Drag or scroll →</p>
+    </div>
+    <div class="reel-track" id="reelTrack"></div>
   </div>
-  <form id="form">
-   <div class="row2">
-    <label for="nm">Your name<input id="nm" required autocomplete="name"></label>
-    <label for="em">Email<input id="em" type="email" required autocomplete="email"></label>
-   </div>
-   <div class="row2">
-    <label for="ty">Booking type<select id="ty"><option>Solo performance</option><option>Pulse Collective show</option><option>Choreography</option><option>Workshop</option><option>Music feature</option></select></label>
-    <label for="dt">Event date<input id="dt" type="date"></label>
-   </div>
-   <label for="msg">Tell us about the event<textarea id="msg" rows="4" placeholder="Venue, city, audience size, budget"></textarea></label>
-   <button class="btn dark" type="submit">Prepare enquiry</button>
-   <div class="ok" id="ok" role="status"></div>
-  </form>
- </div>
 </section>
 
-<footer>
- <div class="wrap">
-  <span>© 2026 Amara Vale. All rights reserved.</span>
-  <span>Sample name and content. Replace with your client's details, videos and photos.</span>
- </div>
+<!-- Music -->
+<section class="music" id="music">
+  <div class="sec-head">
+    <h2 class="big">Music</h2>
+    <p class="label">( Discography )</p>
+  </div>
+  <div class="music-grid">
+    <div class="record" id="record" data-hover data-label="Spin">
+      <div class="vinyl"><div class="label-disc"></div></div>
+      <div class="sleeve"><img id="sleeveImg" src="https://images.unsplash.com/photo-1579539760267-b2e78d9d735e?w=900&q=80&auto=format&fit=crop" alt="Cover art"></div>
+    </div>
+    <div>
+      <p class="now">Latest release</p>
+      <h3 class="album" id="albumTitle">Gravity &amp; Gold</h3>
+      <p class="album-meta" id="albumMeta">EP · 2025 · 5 tracks</p>
+      <ol class="tracks" id="tracks"></ol>
+      <div class="stream">
+        <a href="https://open.spotify.com/" target="_blank" rel="noopener" data-hover>Spotify ↗</a>
+        <a href="https://music.apple.com/" target="_blank" rel="noopener" data-hover>Apple Music ↗</a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" data-hover>YouTube ↗</a>
+        <a href="https://audiomack.com/" target="_blank" rel="noopener" data-hover>Audiomack ↗</a>
+      </div>
+      <div class="releases" id="releases"></div>
+    </div>
+  </div>
+</section>
+
+<!-- World -->
+<section class="world" id="world">
+  <div class="world-grid">
+    <div class="world-copy">
+      <p class="label">( Places performed )</p>
+      <h2 class="big">Around <em class="serif">the</em> world</h2>
+      <p class="muted">18 cities on 4 continents, from festival main stages to underground battles. Hover a city to fly there.</p>
+      <ul class="cities" id="cities"></ul>
+    </div>
+    <div class="globe-wrap">
+      <canvas id="globe" aria-label="3D globe showing cities performed in"></canvas>
+      <div class="globe-tip" id="globeTip"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Crew -->
+<section class="crew" id="crew">
+  <div class="crew-hero reveal-img">
+    <img src="https://images.unsplash.com/photo-1729166240683-d571ede41f8b?w=1800&q=80&auto=format&fit=crop" alt="Dance crew performing on stage" data-parallax>
+    <div class="crew-over">
+      <p class="label">( The crew )</p>
+      <h2 class="huge">Pulse<br>Collective</h2>
+      <p>Co‑founded by Amara in 2019. Six dancers, one sound. Regional champions 2024.</p>
+    </div>
+  </div>
+  <div class="members" id="members"></div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery" aria-label="Gallery">
+  <div class="gcol" data-speed="-0.15"></div>
+  <div class="gcol" data-speed="0.12"></div>
+  <div class="gcol" data-speed="-0.08"></div>
+</section>
+
+<!-- Booking -->
+<section class="book" id="book">
+  <p class="label">( Bookings &amp; collaborations )</p>
+  <a href="#form" class="cta-giant" data-hover data-label="Let’s go">
+    <span>Let’s create</span><span class="serif">something loud</span>
+  </a>
+  <div class="book-grid">
+    <div class="contact">
+      <div><span>Management</span><a href="mailto:bookings@amaravale.example" data-hover>bookings@amaravale.example</a></div>
+      <div><span>Phone</span><p>+1 555 0142</p></div>
+      <div><span>Available for</span><p>Live shows · Crew performances · Choreography · Workshops · Features</p></div>
+      <div class="socials">
+        <a href="https://instagram.com/" target="_blank" rel="noopener" data-hover>Instagram</a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener" data-hover>TikTok</a>
+        <a href="https://youtube.com/" target="_blank" rel="noopener" data-hover>YouTube</a>
+      </div>
+    </div>
+    <form id="form" class="form" novalidate>
+      <label><span>Name</span><input id="fName" name="name" required autocomplete="name"></label>
+      <label><span>Email</span><input id="fEmail" name="email" type="email" required autocomplete="email"></label>
+      <fieldset class="chips">
+        <legend>What are you planning?</legend>
+        <label><input type="radio" name="type" value="Live show" checked><span>Live show</span></label>
+        <label><input type="radio" name="type" value="Crew show"><span>Crew show</span></label>
+        <label><input type="radio" name="type" value="Choreography"><span>Choreography</span></label>
+        <label><input type="radio" name="type" value="Workshop"><span>Workshop</span></label>
+        <label><input type="radio" name="type" value="Feature"><span>Feature</span></label>
+      </fieldset>
+      <label><span>Tell me about it</span><textarea id="fMsg" name="msg" rows="3" placeholder="Date, city, venue, audience"></textarea></label>
+      <button class="send magnetic" type="submit" data-hover><span>Send enquiry</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-ok" id="formOk" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-name" aria-hidden="true">Amara Vale</div>
+  <div class="foot-row">
+    <span>© 2026 Amara Vale</span>
+    <a href="#top" data-hover>Back to top ↑</a>
+  </div>
 </footer>
 
-<script>
-{
-const $=id=>document.getElementById(id);
+<!-- Video lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video" hidden>
+  <button class="lb-x" id="lbX" aria-label="Close video">Close ✕</button>
+  <div class="lb-box" id="lbBox"></div>
+</div>
 
-const stats=[["10","years performing"],["120+","live shows"],["18","cities"],["2","EPs released"]];
-$("stats").innerHTML=stats.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
-
-const skills=[["Afro-contemporary",95],["Hip-hop & street jazz",88],["Lead vocals",90],["Choreography",85],["Songwriting",78]];
-$("skills").innerHTML=skills.map(([s,w])=>`<div class="skill"><div><span>${s}</span><span>${w}%</span></div><i style="--w:${w}%"></i></div>`).join('');
-
-const events=[
- ["2026","music","Headline set, Summer Sounds Festival","Live vocals and choreography with a 4-piece band, main stage."],
- ["2025","music","Released EP “Gravity & Gold”","Five tracks; lead single choreographed as a one-take video."],
- ["2025","dance","Choreographer, national TV dance show","Created three routines for the season final."],
- ["2024","crew","Pulse Collective, 1st place regional crew championship","Led a 6-person routine mixing Afro and hip-hop."],
- ["2023","dance","Principal dancer, international touring company","Nine-country tour, 40 performances."],
- ["2022","music","Debut EP “First Light”","Self-written, recorded with an independent studio."],
- ["2021","crew","Pulse Collective festival circuit","Performed at six summer festivals and two brand launches."],
- ["2019","crew","Co-founded Pulse Collective","Started the crew with five dancers from the same studio."],
- ["2016","dance","BFA in Dance Performance","Contemporary and African dance, minor in voice."]
-];
-const draw=f=>{$("events").innerHTML=events.filter(e=>f==="all"||e[1]===f).map(([y,t,h,p])=>`<li><time>${y}</time><span class="dot"></span><div><span class="tag ${t}">${t[0].toUpperCase()+t.slice(1)}</span><h3>${h}</h3><p>${p}</p></div></li>`).join('')};
-draw("all");
-document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
- document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));
- draw(b.dataset.f);
-}));
-
-/* small poster-style thumbnails, one per item */
-const pal=[["#ff4d3d","#170c10","#ffd23f"],["#170c10","#ff4d3d","#ffd23f"],["#ffd23f","#170c10","#ff4d3d"],["#5a1420","#ffd23f","#ff4d3d"]];
-const figure=(c,x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" stroke="${c}" stroke-linecap="round" fill="none"><circle cx="0" cy="-60" r="13" fill="${c}" stroke="none"/><path d="M0 -46 L4 0" stroke-width="22"/><path d="M2 -40 Q24 -60 30 -84" stroke-width="10"/><path d="M-2 -40 Q-26 -44 -40 -62" stroke-width="10"/><path d="M4 0 Q34 16 58 14" stroke-width="15"/><path d="M0 0 Q-24 24 -42 40" stroke-width="15"/></g>`;
-const poster=(i,w,h)=>{const [a,b,c]=pal[i%4];return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="${w}" height="${h}" fill="${a}"/><circle cx="${w*.72}" cy="${h*.3}" r="${h*.28}" fill="${c}" opacity=".85"/><path d="M0 ${h*.78} Q${w/2} ${h*.7} ${w} ${h*.78} V${h} H0Z" fill="${b}" opacity=".9"/>${figure(b===a?c:b,w*.42,h*.66,h/260)}</svg>`};
-
-const vids=[["Showreel 2026","Dance & vocals","2:45"],["“Gravity” official video","Music video","3:58"],["Pulse Collective, championship set","Crew routine","4:12"],["Live at Summer Sounds","Festival performance","6:30"],["Studio session: “First Light”","Acoustic","3:20"],["Workshop highlights","Teaching","1:50"]];
-$("vids").innerHTML=vids.map(([t,s,l],i)=>`<a class="vid" href="https://www.youtube.com/" target="_blank" rel="noopener"><div class="th">${poster(i,320,180)}<span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" fill="#170c10"/></svg></span><span class="len">${l}</span></div><div class="meta"><h3>${t}</h3><span>${s}</span></div></a>`).join('');
-
-const tracks=[["Gravity & Gold","EP · 2025 · 5 tracks"],["Gravity","Single · 2025"],["First Light","EP · 2022 · 4 tracks"],["Move Like Water","Single · 2021"]];
-$("tracks").innerHTML=tracks.map(([t,s],i)=>`<div class="rel">${poster(i+1,300,300)}<h3>${t}</h3><span>${s}</span><div class="links"><a href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></div></div>`).join('');
-
-const regions=[["Europe",7],["Africa",5],["North America",4],["Asia",2]];
-$("regions").innerHTML=regions.map(([r,n])=>`<div class="region"><div><span>${r}</span><span>${n} cities</span></div><i style="--w:${n/7*100}%"></i></div>`).join('');
-
-const places=[["Lagos","Nigeria","2026","Festival headline"],["London","UK","2025","EP launch show"],["Paris","France","2023","Company tour"],["Berlin","Germany","2023","Company tour"],["Nairobi","Kenya","2024","Crew showcase"],["New York","USA","2024","Choreography lab"],["Accra","Ghana","2022","Music festival"],["Toronto","Canada","2023","Company tour"],["Lisbon","Portugal","2023","Company tour"],["Johannesburg","South Africa","2025","Crew battle"],["Tokyo","Japan","2025","Dance convention"],["Amsterdam","Netherlands","2021","Festival circuit"]];
-$("stamps").innerHTML=places.map(([c,k,y,w])=>`<div class="stamp"><em>${y}</em><b>${c}</b><small>${k}</small><small>${w}</small></div>`).join('');
-
-const team=[["Amara Vale","Co-founder · Lead"],["Jordan Kai","Co-founder · Hip-hop"],["Nia Okoro","Afro-fusion"],["Sam Rivera","Popping & locking"],["Lena Moss","Contemporary"],["Theo Banks","Breaking"]];
-const skin=["#8d5524","#c68642","#5c3317","#e0ac69","#a0522d","#6b3e26"];
-$("team").innerHTML=team.map(([n,r],i)=>`<div class="mem"><svg viewBox="0 0 110 110" aria-hidden="true"><rect width="110" height="110" fill="${pal[i%4][0]}"/><path d="M15 110 Q55 66 95 110Z" fill="${pal[i%4][1]===pal[i%4][0]?'#170c10':pal[i%4][1]}"/><circle cx="55" cy="48" r="22" fill="${skin[i]}"/><path d="M33 44 Q55 14 77 44 Q66 32 55 34 Q44 32 33 44Z" fill="#170c10"/></svg><h3>${n}</h3><span>${r}</span></div>`).join('');
-
-const gal=["Main stage, Summer Sounds","Rehearsal, studio B","“Gravity” video set","Crew championship final","Backstage, London","Workshop, Nairobi","Tour bus, Lisbon"];
-$("gal").innerHTML=gal.map((c,i)=>`<figure>${poster(i+2,400,500)}<figcaption>${c}</figcaption></figure>`).join('');
-const g=$("gal");
-const step=d=>{const w=g.querySelector("figure").offsetWidth+16;g.scrollBy({left:d*w,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};
-$("prev").addEventListener("click",()=>step(-1));
-$("next").addEventListener("click",()=>step(1));
-g.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}if(e.key==="ArrowRight"){e.preventDefault();step(1)}});
-
-$("form").addEventListener("submit",e=>{
- e.preventDefault();
- const t=`Booking enquiry: ${$("ty").value}\nName: ${$("nm").value}\nEmail: ${$("em").value}\nDate: ${$("dt").value||"TBC"}\n\n${$("msg").value}`;
- const ok=$("ok");ok.className="ok show";
- ok.textContent="Your enquiry is ready. Copy it and email bookings@amaravale.example.";
- const b=document.createElement("button");b.type="button";b.className="btn";b.style.cssText="margin-top:10px;background:#ffd23f;border-color:#ffd23f;color:#170c10";b.textContent="Copy enquiry";
- b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(t);b.textContent="Copied"}catch{b.textContent="Copy failed. Select the text in the form instead"}});
- ok.appendChild(document.createElement("br"));ok.appendChild(b);
-});
-}
-</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="main.js"></script>
 </body>
 </html>
